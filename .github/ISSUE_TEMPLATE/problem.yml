@@ -1,0 +1,39 @@
+name: Problem or question
+description: Get help with Daily Toolkit or Daily Toolkit Starter.
+title: "[Support]: "
+labels: [bug]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Daily Toolkit Starter
+        - Daily Toolkit
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Icon pack version
+      placeholder: e.g. 0.2.0
+  - type: input
+    id: environment
+    attributes:
+      label: Stream Deck app version and operating system
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Paper theme
+        - Charcoal theme
+        - Both themes
+        - Not applicable
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, or what would you like help with?
+      description: Include steps, affected icon names and relevant screenshots. Leave out private account or payment information.
+    validations:
+      required: true

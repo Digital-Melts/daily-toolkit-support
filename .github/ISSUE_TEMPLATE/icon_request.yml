@@ -1,0 +1,20 @@
+name: Icon request or suggestion
+description: Suggest a new icon or improvement for either collection.
+title: "[Request]: "
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Daily Toolkit Starter
+        - Daily Toolkit
+        - Either edition
+  - type: textarea
+    id: request
+    attributes:
+      label: Requested icon or improvement
+      description: Describe the action or use case the artwork should represent.
+    validations:
+      required: true
